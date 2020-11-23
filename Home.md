@@ -1,5 +1,5 @@
 
-<img src="/images/foodbank-logo-2.svg">
+<img src="./images/foodbank-logo-2.svg">
 
 Welcome to **FoodBank Superhero Foods** - a web app used to engage and educate primary school aged students about healthy eating through interactive activities. It is being developed by Coders For Causes 
 
