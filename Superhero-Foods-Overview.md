@@ -4,5 +4,5 @@
 
 # Top 3 features
 1. Character profiles & Tucker Island overviews (phase 1)
-2. Recipes section (phase 1)
-3. Game or activity (phase 2) & Video content (phase 3)
+1. Recipes section (phase 1)
+1. Game or activity (phase 2) & Video content (phase 3)
