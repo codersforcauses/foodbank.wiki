@@ -15,6 +15,6 @@ This wiki is the main source of documentation for **developers** working on the 
 
 ## Questions or need help?
 
-Feel free to post in our [Discord][http://discord.codersforcauses.org].
+Feel free to post in our [Discord][http://discord.codersforcauses.org] for any questions.
 
 [website]: https://www.superherofoodshq.org.au/
