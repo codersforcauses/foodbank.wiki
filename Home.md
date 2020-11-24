@@ -11,7 +11,7 @@ This wiki is the main source of documentation for developers working on the Food
 |----------------------------|-------------------------------|--------------------------|---------------------|
 | [[/images/help.png]] | [[/images/users.png]] | [[/images/tools.png]] | [[/images/database.png]] |
 | [About Superhero Foods](Superhero-Foods-Overview) | [Project Requirements](Project-Requirements)       | [Getting Started](Getting-Started) | [Project Timeline](Project-Timeline)|
-| About Superhero Foods - what, why and goals | Description of project requirments | A step-by-step guide to getting started | How the project is run over the summer |
+| About Superhero Foods - what, why and goals | Description of project requirements | A step-by-step guide to getting started | How the project is run over the summer |
 
 ## Questions or need help?
 
