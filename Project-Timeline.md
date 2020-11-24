@@ -1,4 +1,4 @@
-### Timeline
+##  Timeline
 
 22/11/2020  **- Summer Project Start**
 
@@ -27,5 +27,5 @@ Dec 5, 2020  **- Project officially start**
 
 Dec 5, 2020 → Feb 12, 2021 - **Project Duration**
 
-**After Project End
+## After Project End
 We don't expect our participants to submit work outside of the project period but you can choose to keep working on the project after the semester starts (If it's not already completed).
