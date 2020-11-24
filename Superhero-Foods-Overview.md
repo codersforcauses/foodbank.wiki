@@ -63,14 +63,36 @@ Superhero Foods & Everyday Foods pop up and they are dragged into the correct fo
 
 * Catch the Superhero Foods while avoiding the Zombie Foods
 
-**Tucker Island**
+## Tucker Island
 
 Come on an adventure through Tucker Island and find out where all the Superhero Foods live and play.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e66909be-ddc9-4942-896d-d6e1b68093b3/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e66909be-ddc9-4942-896d-d6e1b68093b3/Untitled.png)
-
 Click on each zone of Tucker Island. Once you have visited each place you will score a badge.
 
-**E,g. Banana Bunches**
+* E,g. Banana Bunches
 
-In the tropical regional of Tucker Island a plantation of bananas grows. Grown from young sucker plans green bunches are picked when they are ready and ripen into yellow fruit. (each part of tucker island is highlighted) Characters that live there pop up and provide the information in speech bubbles
+In the tropical regional of Tucker Island a plantation of bananas grows. Grown from young sucker plans green bunches are picked when they are ready and ripen into yellow fruit. (each part of tucker island is highlighted) Characters that live there pop up and provide the information in speech bubbles.
+
+Each zone could include something for the player to do, such as “Vegie Zone” grow your own vegies and come back to harvest them in (amount of hours, which will be different for each vegetable), sort of like the Smurfs game. Keeps the player coming back for more and gives the app another element.
+
+### Recipes
+
+Calling all Master Chefs!
+
+Looking for a yummy recipe? Click here for a range of easy recipes which include your favourite Superhero Food.
+
+Search by ingredient to find the perfect recipe
+
+Recipes listed by category
+
+1. Dips
+2. Pasta & Noodles
+3. Super Snacks
+4. Sensational Salads
+5. Sweet Deserts
+
+Click on a section list recipes
+
+Click on a recipe image & name takes you to the PDF (with download).
+
+Click on step by step – each step shows as a separate page.
