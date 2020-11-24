@@ -1,8 +1,40 @@
 # Key Outcomes of the app
-* Increase awareness of Superhero Foods characters and their superpowers. - Promotion of healthy foods to kids which is engaging and fun. 
-* Long term outcome - Increased knowledge of healthy foods. This links to information and key messages from the Australian Dietary Guidelines. For example, Enjoy a wide variety of nutritious foods from the five food groups everyday. Through the app children will gain an understanding of why they should eat healthy foods and how these foods help them. 
+* **Increase awareness of Superhero Foods characters and their superpowers.** Promotion of healthy foods to kids which is engaging and fun. 
+* **Long term outcome - Increased knowledge of healthy foods.** This links to information and key messages from the Australian Dietary Guidelines. For example, Enjoy a wide variety of nutritious foods from the five food groups everyday. Through the app children will gain an understanding of why they should eat healthy foods and how these foods help them. 
 
 ## Top 3 features
-1. Character profiles & Tucker Island overviews (phase 1)
-1. Recipes section (phase 1)
-1. Game or activity (phase 2) & Video content (phase 3)
+1. Character profiles & Tucker Island overviews
+1. Recipes section
+1. Game or activity & Video content
+
+## When and where app will be used
+
+The target group for the app is school aged children. The app will be promoted through our existing Superhero Foods HQ website (direct link) and social media. The app will be used by kids in the classroom or at home via PC, iPad or phone.
+
+## Walk Through Ideas
+
+### Starting out
+
+Superfruity introduces “What are Superhero Foods” Hi I’m Superfruity welcome to the Superhero Foods adventure! I’m the leader of the Superhero Foods. I live in Healthy Town which is the capital of Tucker Island. I live there with my friends. I’m excited for you to meet them!
+
+### What are Superhero Foods?
+
+Add in a basic animation effect “”Everyday foods transform and they become Superhero Foods. These foods have amazing powers that protect you, keep you strong and give you all the energy you need.
+
+Click on an Everyday Food and watch them transform (This section contains all 74 foods) Text to include information about Superpower, use, likes (as per handbook) [https://www.superherofoodshq.org.au/product/shf-handbook/](https://www.superherofoodshq.org.au/product/shf-handbook/)
+
+Once you have learnt about all the Superhero Foods you will score a badge.
+
+### Badges
+
+Badges represent each section of learning
+
+- Master of the Five Food Groups
+- Legend of the lands
+- Healthy Hero
+
+Come on a fun food adventure to find out how you can be super strong and healthy too with Superhero Foods.
+
+### What are Zombie Foods?
+
+Zombie Foods are high in sugar, salt and fat – (Basic run through the types of Zombie Foods)
