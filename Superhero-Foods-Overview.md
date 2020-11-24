@@ -21,7 +21,7 @@ Superfruity introduces “What are Superhero Foods” Hi I’m Superfruity welco
 
 Add in a basic animation effect “”Everyday foods transform and they become Superhero Foods. These foods have amazing powers that protect you, keep you strong and give you all the energy you need.
 
-Click on an Everyday Food and watch them transform (This section contains all 74 foods) Text to include information about Superpower, use, likes (as per [handbook](https://www.superherofoodshq.org.au/product/shf-handbook/))
+Click on an Everyday Food and watch them transform (This section contains all 74 foods) Text to include information about Superpower, use, likes (as per [handbook](https://www.superherofoodshq.org.au/product/shf-handbook/)).
 
 Once you have learnt about all the Superhero Foods you will score a badge.
 
@@ -39,7 +39,7 @@ Come on a fun food adventure to find out how you can be super strong and healthy
 
 Zombie Foods are high in sugar, salt and fat – (Basic run through the types of Zombie Foods)
 
-**Five Food Groups**
+###  Five Food Groups
 
 Click on a section of the Five Food groups and Super Fruity introduces each of sections:
 
@@ -53,10 +53,24 @@ Size of groups – we need lots each day.
 
 Once all sections have been explained they score a badge (symbol) for each group
 
-**Drag and drop – game**
+### Drag and drop – game
 
 Superhero Foods & Everyday Foods pop up and they are dragged into the correct food group..
 
-**Choose Superhero Foods Game**
+### Choose Superhero Foods Game
 
 [https://www.youtube.com/watch?v=fR-iVsSEYq0](https://www.youtube.com/watch?v=fR-iVsSEYq0)
+
+* Catch the Superhero Foods while avoiding the Zombie Foods
+
+**Tucker Island**
+
+Come on an adventure through Tucker Island and find out where all the Superhero Foods live and play.
+
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e66909be-ddc9-4942-896d-d6e1b68093b3/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e66909be-ddc9-4942-896d-d6e1b68093b3/Untitled.png)
+
+Click on each zone of Tucker Island. Once you have visited each place you will score a badge.
+
+**E,g. Banana Bunches**
+
+In the tropical regional of Tucker Island a plantation of bananas grows. Grown from young sucker plans green bunches are picked when they are ready and ripen into yellow fruit. (each part of tucker island is highlighted) Characters that live there pop up and provide the information in speech bubbles
