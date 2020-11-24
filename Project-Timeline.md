@@ -8,7 +8,7 @@
 23/11/2020 → 29/11/2020  **- Training Week 1**
 
 - Team member added to associated Github project repository
-- Project brief and planned tech stack released (Check the **README.md** file in the project repository)
+- Project brief and planned tech stack released
 - Get familiar with basic web technology (HTML, CSS, Javascript)
 - Complete basic TODO app
 
