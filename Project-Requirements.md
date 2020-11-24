@@ -1,6 +1,12 @@
-## Walk Through Ideas
+## Site Breakdown
 
-### Starting out
+### Site Map
+
+This is the site structure for the app.
+
+<img src="./images/sitemap.PNG">
+
+### Home Page
 
 Superfruity introduces “What are Superhero Foods” Hi I’m Superfruity welcome to the Superhero Foods adventure! I’m the leader of the Superhero Foods. I live in Healthy Town which is the capital of Tucker Island. I live there with my friends. I’m excited for you to meet them!
 
