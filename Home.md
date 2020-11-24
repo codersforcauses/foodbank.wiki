@@ -15,7 +15,7 @@ This wiki is the main source of documentation for developers working on the Food
 
 ## Questions or need help?
 
-Feel free to post in our [Discord][discord] for any questions.
+Feel free to post in our [Discord][discord] if you have any questions.
 
 [discord]: http://discord.codersforcauses.org 
 [website]: https://www.superherofoodshq.org.au/
