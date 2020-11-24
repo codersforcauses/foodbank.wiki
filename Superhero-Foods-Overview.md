@@ -1,4 +1,4 @@
-# Key Outcomes of the app
+## Key Outcomes of the app
 * **Increase awareness of Superhero Foods characters and their superpowers.** Promotion of healthy foods to kids which is engaging and fun. 
 * **Long term outcome - Increased knowledge of healthy foods.** This links to information and key messages from the Australian Dietary Guidelines. For example, Enjoy a wide variety of nutritious foods from the five food groups everyday. Through the app children will gain an understanding of why they should eat healthy foods and how these foods help them. 
 
@@ -21,7 +21,7 @@ Superfruity introduces “What are Superhero Foods” Hi I’m Superfruity welco
 
 Add in a basic animation effect “”Everyday foods transform and they become Superhero Foods. These foods have amazing powers that protect you, keep you strong and give you all the energy you need.
 
-Click on an Everyday Food and watch them transform (This section contains all 74 foods) Text to include information about Superpower, use, likes (as per handbook) [https://www.superherofoodshq.org.au/product/shf-handbook/](https://www.superherofoodshq.org.au/product/shf-handbook/)
+Click on an Everyday Food and watch them transform (This section contains all 74 foods) Text to include information about Superpower, use, likes (as per [handbook](https://www.superherofoodshq.org.au/product/shf-handbook/))
 
 Once you have learnt about all the Superhero Foods you will score a badge.
 
@@ -38,3 +38,25 @@ Come on a fun food adventure to find out how you can be super strong and healthy
 ### What are Zombie Foods?
 
 Zombie Foods are high in sugar, salt and fat – (Basic run through the types of Zombie Foods)
+
+**Five Food Groups**
+
+Click on a section of the Five Food groups and Super Fruity introduces each of sections:
+
+E.g. Vegetables
+
+What’s in the group e.g. a range of vegetables including tinned and frozen
+
+Why we need to eat them e.g. contain vitamins and minerals & protect our body
+
+Size of groups – we need lots each day.
+
+Once all sections have been explained they score a badge (symbol) for each group
+
+**Drag and drop – game**
+
+Superhero Foods & Everyday Foods pop up and they are dragged into the correct food group..
+
+**Choose Superhero Foods Game**
+
+[https://www.youtube.com/watch?v=fR-iVsSEYq0](https://www.youtube.com/watch?v=fR-iVsSEYq0)
