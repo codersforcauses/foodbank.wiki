@@ -10,7 +10,7 @@ Jan 9, 2021 → Jan 31, 2021 - **Development Period 2**
 
 Feb 1, 2021 → Feb 13, 2021 - **Development Period 3**
 
-Feb 13, 2021 - **Projects officially end
+Feb 13, 2021 - **Projects officially end**
 
 
 ###  After Projects End
