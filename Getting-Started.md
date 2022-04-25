@@ -27,3 +27,14 @@ They should all return something, if not please reach out to our committee membe
 4. Once the changes and fixes have been made your branch will be merged into the main branch and you'll be good to swap to a new issue.
 
 This process may seem daunting at first but the key is repetition and perseverance.
+
+## Technologies used
+### Frontend
+- This project uses NextJS, an extensive framework built on top of **React** and provides server-side rendering which is beneficial for faster page renders and better SEO as well as other features such as inbuilt image compression.
+- Tailwind CSS has been used to style components in the project, but normal css is used where necessary.
+- Headless UI has been used mostly when basic animations (such as pop-up transitions) are required.
+
+### Backend
+- This webapp is serverless - We don't have a server for this web app. 
+- We used Firebase to facilitate authentication and storing user progress.
+- We leveraged Notion API to use a Notion workspace as a CMS for adding, removing and editing recipes or characters in the website.
